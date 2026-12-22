@@ -1,0 +1,10 @@
+{
+    "name": "facturel/connect",
+    "description": "Nombre reservado por Facturel (facturacion electronica argentina con ARCA). El paquete oficial todavia no esta publicado.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://facturel.com.ar",
+    "authors": [{ "name": "Facturel", "email": "hola@facturel.com.ar" }],
+    "keywords": ["facturel", "arca", "afip", "factura electronica", "argentina"],
+    "require": { "php": ">=7.4" }
+}
