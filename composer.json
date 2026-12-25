@@ -1,10 +1,23 @@
 {
     "name": "facturel/connect",
-    "description": "Nombre reservado por Facturel (facturacion electronica argentina con ARCA). El paquete oficial todavia no esta publicado.",
+    "description": "Facturel Connect: la pantalla de facturación electrónica de ARCA (ex AFIP) para incrustar en tu sistema. Ya funciona y no hay que instalar ninguna librería. Guía: facturel.com.ar/connect/",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://facturel.com.ar",
-    "authors": [{ "name": "Facturel", "email": "hola@facturel.com.ar" }],
-    "keywords": ["facturel", "arca", "afip", "factura electronica", "argentina"],
-    "require": { "php": ">=7.4" }
+    "homepage": "https://facturel.com.ar/connect/",
+    "authors": [
+        {
+            "name": "Facturel",
+            "email": "hola@facturel.com.ar"
+        }
+    ],
+    "keywords": [
+        "facturel",
+        "arca",
+        "afip",
+        "factura electronica",
+        "argentina"
+    ],
+    "require": {
+        "php": ">=7.4"
+    }
 }
