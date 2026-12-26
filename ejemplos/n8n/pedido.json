@@ -1,0 +1,6 @@
+{
+  "simular": true,
+  "cliente": { "cuit": "20111111112", "nombre": "Ana Pérez" },
+  "items": [{ "descripcion": "Bolsa de alimento 15 kg", "cantidad": 2, "precio_unitario": 7500 }],
+  "precio_final": true
+}
