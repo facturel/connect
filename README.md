@@ -12,8 +12,18 @@
 - Guía paso a paso, para un software que usan varios negocios: https://facturel.com.ar/connect/guia-de-bloques.html
 - Cómo se programa para un solo negocio: https://facturel.com.ar/connect/para-tu-negocio.html#para-programar
 - La guía para software de varios negocios, en un solo archivo, para asistentes de IA: https://facturel.com.ar/connect-ia.md
-- Ejemplos en Node y PHP: https://facturel.com.ar/connect-ejemplos.zip
 - Precios: https://facturel.com.ar/connect/precios.html
+
+## Ejemplos
+
+| Tu caso | Ejemplo |
+|---|---|
+| Una planilla de Excel | [Macro que hace una factura por fila](ejemplos/excel) |
+| Un programa en Visual Basic 6, Access o .NET | [Módulo y ejemplo en C#](ejemplos/visual-basic-access-net) |
+| Un flujo en n8n | [Conector y pedido por HTTP](ejemplos/n8n) |
+| Un software web que usan varios negocios | [Servidor en Node y PHP](ejemplos/software-para-varios-negocios) |
+
+Si no sabés cuál es el tuyo: https://facturel.com.ar/connect/#tu-caso
 
 ## Quién hace qué
 
@@ -29,6 +39,6 @@ Integrarlo cuesta $0. Cada CUIT que factura tiene su cuenta de Facturel, que es 
 
 ## Este repositorio
 
-Acá va a estar la librería oficial para PHP (`facturel/connect`). Todavía no tiene código y no hace falta para integrar: seguí la guía de tu caso.
+Tiene los ejemplos de arriba. También va a estar acá la librería oficial para PHP (`facturel/connect`): todavía no tiene código y no hace falta para integrar.
 
 Los paquetes de Facturel son `facturel-connect`, `@facturel/connect` y `n8n-nodes-facturel` en npm, y `facturel/connect` en Packagist. Si encontrás otro que diga ser nuestro, avisanos a hola@facturel.com.ar.
